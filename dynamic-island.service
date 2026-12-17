@@ -1,0 +1,20 @@
+[Unit]
+Description=Dynamic Island (isla de Plasma)
+After=graphical-session.target
+PartOf=graphical-session.target
+# si falla más de 6 veces en un minuto, se rinde (evita bucles)
+StartLimitIntervalSec=60
+StartLimitBurst=6
+
+[Service]
+Type=simple
+Environment=QT_QPA_PLATFORM=wayland
+Environment=QML_XHR_ALLOW_FILE_READ=1
+ExecStart=/usr/bin/qml6 %h/.local/share/dynamic-island/island.qml
+# se reinicia siempre que se cierre sola (p. ej. al reconectar un monitor sale como si fuera normal);
+# desde Ajustes se para el servicio, y entonces no vuelve
+Restart=always
+RestartSec=2
+
+[Install]
+WantedBy=graphical-session.target

@@ -1,0 +1,14 @@
+{
+  "KPlugin": {
+    "Id": "island-passthrough",
+    "Name": "Isla: atravesar clics",
+    "Description": "Atajo global que alterna que la Dynamic Island deje pasar los clics a las ventanas de detrás",
+    "Authors": [{"Name": "alexddp"}],
+    "License": "GPL-2.0+",
+    "Version": "1.0",
+    "EnabledByDefault": true
+  },
+  "KPackageStructure": "KWin/Script",
+  "X-Plasma-API": "javascript",
+  "X-Plasma-MainScript": "code/main.js"
+}
