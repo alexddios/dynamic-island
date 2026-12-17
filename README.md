@@ -15,3 +15,7 @@ Hecha con QML (Qt 6) y Python. Probada en CachyOS con Plasma en Wayland.
 - `kwin-island-passthrough/`: atajo para atravesar la isla con el ratón.
 
 Los datos personales (`data/`: notas, tareas, ajustes) no se guardan aquí.
+
+## Licencia
+
+[MIT](LICENSE) © 2026 Álex de Dios
